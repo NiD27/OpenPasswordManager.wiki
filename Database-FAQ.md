@@ -1,4 +1,3 @@
-# Database FAQ
 *  Where is the database located?
 > opm\site.db
 * How to create a new database?
