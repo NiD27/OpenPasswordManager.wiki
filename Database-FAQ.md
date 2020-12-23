@@ -4,6 +4,6 @@
 > 1. Delete site.db
 > 2. Open cmd in the OpenPasswordManager folder
 > > `python`<br/>
-> > `from opm.__init__ import db`<br/>
+> > `from opm import db`<br/>
 > > `db.create_all()`<br/>
 > > `exit()`<br/>
